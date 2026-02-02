@@ -35,7 +35,7 @@ public class KafkaEmailConsumer {
             Authenticator auth = new Authenticator() {
                 //override the getPasswordAuthentication method
                 protected PasswordAuthentication getPasswordAuthentication() {
-                    return new PasswordAuthentication(emailDto.getFrom(), "jncx wwyl ngqz jejs");  //app password
+                    return new PasswordAuthentication(emailDto.getFrom(), "password");  //app password
                 }
             };
             Session session = Session.getInstance(props, auth);
